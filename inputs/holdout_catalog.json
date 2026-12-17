@@ -1,0 +1,306 @@
+{
+  "topology_families": [
+    "case197_snem",
+    "case2742_goc",
+    "case2746wop_k",
+    "case2868_rte",
+    "case30_as",
+    "case60_c",
+    "case6468_rte",
+    "case73_ieee_rts",
+    "case78484_epigrids",
+    "case793_goc",
+    "case9241_pegase",
+    "case9591_goc"
+  ],
+  "cases": [
+    {
+      "case_name": "pglib_opf_case60_c",
+      "filename": "pglib_opf_case60_c.m",
+      "topology_family": "case60_c",
+      "regime": "typ",
+      "size_tier": "small",
+      "sha256": "037a3b165bb75c336fd98f61562a3a80f925f74c5390545a19fbcb591f658d94"
+    },
+    {
+      "case_name": "pglib_opf_case60_c__api",
+      "filename": "pglib_opf_case60_c__api.m",
+      "topology_family": "case60_c",
+      "regime": "api",
+      "size_tier": "small",
+      "sha256": "dc09274d4f2adaf73ed0d8a56e1d0e0d4d647dd9d96c8c8b3d72a5019cddadc7"
+    },
+    {
+      "case_name": "pglib_opf_case60_c__sad",
+      "filename": "pglib_opf_case60_c__sad.m",
+      "topology_family": "case60_c",
+      "regime": "sad",
+      "size_tier": "small",
+      "sha256": "6457309e33b7ba677cdf0f460becedbf2387f9585878ed5a7c72b03e1409929f"
+    },
+    {
+      "case_name": "pglib_opf_case30_as",
+      "filename": "pglib_opf_case30_as.m",
+      "topology_family": "case30_as",
+      "regime": "typ",
+      "size_tier": "small",
+      "sha256": "46dc01a6e4528eafe417e32f2e548d7d1585e0d6de566a62544f43a481e5e9c3"
+    },
+    {
+      "case_name": "pglib_opf_case30_as__api",
+      "filename": "pglib_opf_case30_as__api.m",
+      "topology_family": "case30_as",
+      "regime": "api",
+      "size_tier": "small",
+      "sha256": "feda7cca508bd20e7fd6d9769674e5dbabd019a544a604c008d120188d27d4cf"
+    },
+    {
+      "case_name": "pglib_opf_case30_as__sad",
+      "filename": "pglib_opf_case30_as__sad.m",
+      "topology_family": "case30_as",
+      "regime": "sad",
+      "size_tier": "small",
+      "sha256": "67243c9f6457942591dfb8b291c87a98a41f644c1950e2830837d0246839e691"
+    },
+    {
+      "case_name": "pglib_opf_case73_ieee_rts",
+      "filename": "pglib_opf_case73_ieee_rts.m",
+      "topology_family": "case73_ieee_rts",
+      "regime": "typ",
+      "size_tier": "small",
+      "sha256": "fe8f15a2391e2c92138b712d146b04c038f0727e8e9220e1c6065507ea12a22c"
+    },
+    {
+      "case_name": "pglib_opf_case73_ieee_rts__api",
+      "filename": "pglib_opf_case73_ieee_rts__api.m",
+      "topology_family": "case73_ieee_rts",
+      "regime": "api",
+      "size_tier": "small",
+      "sha256": "3fd36181006270ffa584230ad02559f2a5d2c7bd03d8b1ee084086ccef09c6e8"
+    },
+    {
+      "case_name": "pglib_opf_case73_ieee_rts__sad",
+      "filename": "pglib_opf_case73_ieee_rts__sad.m",
+      "topology_family": "case73_ieee_rts",
+      "regime": "sad",
+      "size_tier": "small",
+      "sha256": "ece2125916cb1dacff0112fca1b108bbe0c181d159c3cfc6b21cdc5f4d3969bc"
+    },
+    {
+      "case_name": "pglib_opf_case793_goc",
+      "filename": "pglib_opf_case793_goc.m",
+      "topology_family": "case793_goc",
+      "regime": "typ",
+      "size_tier": "medium",
+      "sha256": "bd4eee7cdbc22f5ea1fdb2b5756a46c0d2b2e871a19df8b6169008435025992f"
+    },
+    {
+      "case_name": "pglib_opf_case793_goc__api",
+      "filename": "pglib_opf_case793_goc__api.m",
+      "topology_family": "case793_goc",
+      "regime": "api",
+      "size_tier": "medium",
+      "sha256": "40e25bfdf03792746f77dab68368ef076ce71330d423285c9fc8db6a3dadf145"
+    },
+    {
+      "case_name": "pglib_opf_case793_goc__sad",
+      "filename": "pglib_opf_case793_goc__sad.m",
+      "topology_family": "case793_goc",
+      "regime": "sad",
+      "size_tier": "medium",
+      "sha256": "0d6c7eb732f6b9a3dd190d2c2f9deee1042059287982628366fb7f4ab560c141"
+    },
+    {
+      "case_name": "pglib_opf_case197_snem",
+      "filename": "pglib_opf_case197_snem.m",
+      "topology_family": "case197_snem",
+      "regime": "typ",
+      "size_tier": "medium",
+      "sha256": "599c83008f4736553b973060d030f1f1b3f40bcc093497a1639a2c84e6a5bfee"
+    },
+    {
+      "case_name": "pglib_opf_case197_snem__api",
+      "filename": "pglib_opf_case197_snem__api.m",
+      "topology_family": "case197_snem",
+      "regime": "api",
+      "size_tier": "medium",
+      "sha256": "aa8fe7bc246caba47b9d07179213bb2b7e2aa097a341bdc4729f4971ef4269dd"
+    },
+    {
+      "case_name": "pglib_opf_case197_snem__sad",
+      "filename": "pglib_opf_case197_snem__sad.m",
+      "topology_family": "case197_snem",
+      "regime": "sad",
+      "size_tier": "medium",
+      "sha256": "00766ef76163447cb9921076848e05a4bc399f3a3ebecc7f44a052193054ad56"
+    },
+    {
+      "case_name": "pglib_opf_case2742_goc",
+      "filename": "pglib_opf_case2742_goc.m",
+      "topology_family": "case2742_goc",
+      "regime": "typ",
+      "size_tier": "large",
+      "sha256": "3eb4f62f03e6a0e22cd5fc11af789585730c81efabac756b802a262f80a0d83c"
+    },
+    {
+      "case_name": "pglib_opf_case2742_goc__api",
+      "filename": "pglib_opf_case2742_goc__api.m",
+      "topology_family": "case2742_goc",
+      "regime": "api",
+      "size_tier": "large",
+      "sha256": "fe0bce84cdae914356bee2792983a274456cf801414b0fab623b60ab1d50069c"
+    },
+    {
+      "case_name": "pglib_opf_case2742_goc__sad",
+      "filename": "pglib_opf_case2742_goc__sad.m",
+      "topology_family": "case2742_goc",
+      "regime": "sad",
+      "size_tier": "large",
+      "sha256": "989cafd3293261b4c0dac5ebc7b5de986aed9b39856784f265ef1a52edcb1341"
+    },
+    {
+      "case_name": "pglib_opf_case9591_goc",
+      "filename": "pglib_opf_case9591_goc.m",
+      "topology_family": "case9591_goc",
+      "regime": "typ",
+      "size_tier": "large",
+      "sha256": "ff834cb9cb70532c262860ddcca6c7f50d000cb44d7ed0998ba321b4077caac6"
+    },
+    {
+      "case_name": "pglib_opf_case9591_goc__api",
+      "filename": "pglib_opf_case9591_goc__api.m",
+      "topology_family": "case9591_goc",
+      "regime": "api",
+      "size_tier": "large",
+      "sha256": "4b6d3039876f6011ae130613711837342f6dd875756421714e9ae3fef495e32d"
+    },
+    {
+      "case_name": "pglib_opf_case9591_goc__sad",
+      "filename": "pglib_opf_case9591_goc__sad.m",
+      "topology_family": "case9591_goc",
+      "regime": "sad",
+      "size_tier": "large",
+      "sha256": "63d9ca1016f49d6c084144ddb7ec8de7366ba45907f7030694f283e275445f88"
+    },
+    {
+      "case_name": "pglib_opf_case78484_epigrids",
+      "filename": "pglib_opf_case78484_epigrids.m",
+      "topology_family": "case78484_epigrids",
+      "regime": "typ",
+      "size_tier": "large",
+      "sha256": "b9d8f673e4e409747f67ccb9989a38609d8327f800e8d18caf3eb4575eb3a7f2"
+    },
+    {
+      "case_name": "pglib_opf_case78484_epigrids__api",
+      "filename": "pglib_opf_case78484_epigrids__api.m",
+      "topology_family": "case78484_epigrids",
+      "regime": "api",
+      "size_tier": "large",
+      "sha256": "04946a014d587159dbb8ad15d169d141316c0dc377d286e0eb5cd33599648208"
+    },
+    {
+      "case_name": "pglib_opf_case78484_epigrids__sad",
+      "filename": "pglib_opf_case78484_epigrids__sad.m",
+      "topology_family": "case78484_epigrids",
+      "regime": "sad",
+      "size_tier": "large",
+      "sha256": "58a4eac3b7213ab5920bded0c015b415592a3593667597c819fa647f6134117d"
+    },
+    {
+      "case_name": "pglib_opf_case2746wop_k",
+      "filename": "pglib_opf_case2746wop_k.m",
+      "topology_family": "case2746wop_k",
+      "regime": "typ",
+      "size_tier": "large",
+      "sha256": "81890d6b2aeaae0310909529edd9584405210534ab6387e1a4e4bb9c31e5f160"
+    },
+    {
+      "case_name": "pglib_opf_case2746wop_k__api",
+      "filename": "pglib_opf_case2746wop_k__api.m",
+      "topology_family": "case2746wop_k",
+      "regime": "api",
+      "size_tier": "large",
+      "sha256": "1a00f77f2da15577f356c7b09935fb14d60da4ef8ee27a94ea9d538f66da1023"
+    },
+    {
+      "case_name": "pglib_opf_case2746wop_k__sad",
+      "filename": "pglib_opf_case2746wop_k__sad.m",
+      "topology_family": "case2746wop_k",
+      "regime": "sad",
+      "size_tier": "large",
+      "sha256": "835311acf73c13e2e8c037182f5098c75a375c2f79dc8277678f3734fdc489e6"
+    },
+    {
+      "case_name": "pglib_opf_case9241_pegase",
+      "filename": "pglib_opf_case9241_pegase.m",
+      "topology_family": "case9241_pegase",
+      "regime": "typ",
+      "size_tier": "large",
+      "sha256": "d55833986cc4e3e417cad93458f39810e1ed6a54aaa2a979200b0232f271474d"
+    },
+    {
+      "case_name": "pglib_opf_case9241_pegase__api",
+      "filename": "pglib_opf_case9241_pegase__api.m",
+      "topology_family": "case9241_pegase",
+      "regime": "api",
+      "size_tier": "large",
+      "sha256": "f7b9d360baa00ec8622ae8969e187a44ceb1156fdcc67d0a71680e179ca28d10"
+    },
+    {
+      "case_name": "pglib_opf_case9241_pegase__sad",
+      "filename": "pglib_opf_case9241_pegase__sad.m",
+      "topology_family": "case9241_pegase",
+      "regime": "sad",
+      "size_tier": "large",
+      "sha256": "ac5e9578e01af3d7698fd6b23734d9e70e967b032dc137c1a916bef79f0e5096"
+    },
+    {
+      "case_name": "pglib_opf_case2868_rte",
+      "filename": "pglib_opf_case2868_rte.m",
+      "topology_family": "case2868_rte",
+      "regime": "typ",
+      "size_tier": "large",
+      "sha256": "52f6e1465a40a5fe7e163439bdd9144ecea55a7863afa6f21242d45147b8d466"
+    },
+    {
+      "case_name": "pglib_opf_case2868_rte__api",
+      "filename": "pglib_opf_case2868_rte__api.m",
+      "topology_family": "case2868_rte",
+      "regime": "api",
+      "size_tier": "large",
+      "sha256": "e0101a0c854a1ebfd4bdb3fb8abe38ae0f2bb3f1fc367dc4d82d117ab8ef38f5"
+    },
+    {
+      "case_name": "pglib_opf_case2868_rte__sad",
+      "filename": "pglib_opf_case2868_rte__sad.m",
+      "topology_family": "case2868_rte",
+      "regime": "sad",
+      "size_tier": "large",
+      "sha256": "5fc04327d7784234fd69318178e8600c513fe0c2288894be1b23f614fe18c79e"
+    },
+    {
+      "case_name": "pglib_opf_case6468_rte",
+      "filename": "pglib_opf_case6468_rte.m",
+      "topology_family": "case6468_rte",
+      "regime": "typ",
+      "size_tier": "large",
+      "sha256": "b10fbfb66104bc8592e9546d4c7370497fe249406c8915fe53b3a01b1f2dc631"
+    },
+    {
+      "case_name": "pglib_opf_case6468_rte__api",
+      "filename": "pglib_opf_case6468_rte__api.m",
+      "topology_family": "case6468_rte",
+      "regime": "api",
+      "size_tier": "large",
+      "sha256": "5330baacbca7ea83b597ea2a968813b16e66cb5eaf73f0046be0b8bc9a35ab6b"
+    },
+    {
+      "case_name": "pglib_opf_case6468_rte__sad",
+      "filename": "pglib_opf_case6468_rte__sad.m",
+      "topology_family": "case6468_rte",
+      "regime": "sad",
+      "size_tier": "large",
+      "sha256": "03a7a5997ac4c03164ba58a29ac9f3ba334c3630563c5baff9c60b700f032629"
+    }
+  ]
+}

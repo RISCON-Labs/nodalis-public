@@ -1,0 +1,25 @@
+name: ci
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  build-and-smoke:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install Eigen3 and NumPy
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y libeigen3-dev g++
+          python3 -m pip install --upgrade pip numpy
+      - name: Build Nodalis v3 CLI and C-ABI shared library (-O3 -Wall -Wextra -Werror)
+        run: bash build_v3.sh
+      - name: Run offline smoke tests & archived holdout verdict recomputation
+        run: python3 tests/smoke_nodalis.py
+      - name: Verify SHA-256 manifest
+        run: sha256sum -c SHA256SUMS.txt
