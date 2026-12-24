@@ -42,9 +42,15 @@ else
   ARCH_FLAG="-march=native"
 fi
 
-"$CXX" -std=c++17 -O3 "$ARCH_FLAG" -Wall -Wextra -Werror \
+# On AVX10 processors clang 18 warns about its own -march=native feature set.
+WARN=(-Wall -Wextra -Werror)
+if "$CXX" -Werror -Wno-error=invalid-feature-combination -x c++ -fsyntax-only /dev/null 2>/dev/null; then
+  WARN+=(-Wno-error=invalid-feature-combination)
+fi
+
+"$CXX" -std=c++17 -O3 "$ARCH_FLAG" "${WARN[@]}" \
   -isystem "$EIGEN_INC" "$SRC" -o "$OUT/nodalis_opf_v3"
-"$CXX" -std=c++17 -O3 "$ARCH_FLAG" -Wall -Wextra -Werror -shared -fPIC -DNODALIS_BUILD_LIB \
+"$CXX" -std=c++17 -O3 "$ARCH_FLAG" "${WARN[@]}" -shared -fPIC -DNODALIS_BUILD_LIB \
   -isystem "$EIGEN_INC" "$SRC" -o "$OUT/libnodalis_opf_v3.$LIB_EXT"
 
 ln -sfn nodalis_opf_v3 "$OUT/nodalis_opf_v2"
